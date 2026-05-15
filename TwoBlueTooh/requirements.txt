@@ -1,0 +1,2 @@
+# Minimal requirements. `comtypes` is pulled by some packages but listed for clarity.
+comtypes
